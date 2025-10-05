@@ -1,0 +1,22 @@
+{
+  "poll_interval_seconds": 10,
+  "filters": [
+    {
+      "name": "default",
+      "enabled": true,
+      "criteria": {
+        "model": [],
+        "color": [],
+        "max_price_stars": 125,
+        "limited_only": true,
+        "exclude_sold_out": true,
+        "min_price_stars": 125
+      },
+      "buy": {
+        "recipient": "@sarih",
+        "hide_name": false,
+        "message": ""
+      }
+    }
+  ]
+}
